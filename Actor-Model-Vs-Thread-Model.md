@@ -1,4 +1,5 @@
 # Video Explicativo
+https://www.youtube.com/watch?v=6ZzLMCYUvnU
 # Modelo de Actores
 
 Un actor es considerado como una primitiva unidad fundamental de computación, es “eso” que recibe un mensaje y hace un computo basado en aquel mensaje.
